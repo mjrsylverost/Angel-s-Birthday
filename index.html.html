@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BREACH DETECTED // ANGEL_17.EXE</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+  :root{--red:#e60012;--black:#0a0a0c;--white:#f5f5f5;--yellow:#fcd700;--green:#00ff41;--blue:#00a8ff;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--black);color:var(--white);font-family:'Montserrat',sans-serif;min-height:100vh;background-image:radial-gradient(#222 1px,transparent 1px);background-size:20px 20px;overflow-x:hidden;}
+  #hs{position:fixed;inset:0;background:#020402;color:var(--green);font-family:'Share Tech Mono',monospace;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;}
+  .tb{max-width:650px;width:100%;background:#031203;border:2px solid var(--green);padding:25px;box-shadow:0 0 30px rgba(0,255,65,.35);}
+  .th{border-bottom:1px solid var(--green);padding-bottom:8px;margin-bottom:15px;display:flex;justify-content:space-between;font-size:.85rem;}
+  #tl{min-height:160px;font-size:1.05rem;line-height:1.65;white-space:pre-line;}
+  .pw{width:100%;height:18px;border:1px solid var(--green);margin-top:15px;padding:2px;}
+  .pb{height:100%;width:0%;background:var(--green);transition:width .4s ease;}
+  .gf{animation:ga .25s steps(2,end) infinite;}
+  @keyframes ga{0%{transform:translate(0);}25%{transform:translate(-10px,5px);filter:invert(1);}50%{transform:translate(10px,-5px);filter:hue-rotate(90deg);}75%{transform:translate(-5px,-8px);}100%{transform:translate(0);}}
+  .mw{max-width:1320px;margin:0 auto;padding:35px 20px;display:none;}
+  .dg{display:grid;grid-template-columns:280px 1fr 280px;gap:25px;align-items:start;}
+  @media(max-width:1024px){.dg{grid-template-columns:1fr;}}
+  .ri{opacity:0;transform:translateY(25px) scale(.96);transition:all .65s cubic-bezier(.175,.885,.32,1.275);margin-bottom:24px;}
+  .ri.show{opacity:1;transform:translateY(0) scale(1);}
+  .sc{background:#121216;border:4px solid var(--yellow);padding:22px 18px;box-shadow:8px 8px 0 var(--red);text-align:center;}
+  .st{font-family:'Anton',sans-serif;font-size:1.2rem;color:var(--yellow);letter-spacing:1px;line-height:1.3;margin-bottom:16px;}
+  .sr{display:flex;justify-content:center;gap:10px;background:#000;padding:14px 10px;border:3px solid var(--white);margin-bottom:14px;}
+  .rl{width:62px;height:78px;background:#1a1a1f;border:2px solid var(--red);display:flex;align-items:center;justify-content:center;font-family:'Share Tech Mono',monospace;font-size:2.6rem;font-weight:bold;color:var(--green);text-shadow:0 0 10px var(--green);}
+  .sm{font-family:'Anton',sans-serif;font-size:1.25rem;color:var(--white);background:var(--red);padding:8px 10px;letter-spacing:1px;opacity:0;transform:scale(.8);transition:.4s ease;}
+  .sm.show{opacity:1;transform:scale(1);}
+  .hb{background:var(--red);padding:20px 24px;transform:rotate(-1.5deg) skew(-4deg);border:4px solid var(--white);box-shadow:10px 10px 0 var(--white);text-align:center;}
+  .hb h1{font-family:'Anton',sans-serif;font-size:2.6rem;letter-spacing:2.5px;text-shadow:4px 4px 0 #000;}
+  .hb p{font-weight:900;background:#000;color:var(--yellow);display:inline-block;padding:5px 14px;margin-top:8px;font-size:.85rem;}
+  .cb{background:#141414;border:4px solid var(--white);padding:24px;box-shadow:10px 10px 0 var(--red);}
+  .cc{background:#000;border:3px solid var(--red);padding:24px;text-align:center;}
+  .cc h2{font-family:'Anton',sans-serif;color:var(--red);font-size:2.1rem;margin-bottom:12px;letter-spacing:1.5px;}
+  .cc p{line-height:1.7;margin-bottom:14px;font-size:1.02rem;}
+  .xb{margin-top:18px;padding:14px;background:#111;border:2px dashed var(--yellow);}
+  .xh{font-family:'Share Tech Mono',monospace;font-size:1.3rem;color:var(--green);background:#000;padding:10px 14px;display:inline-block;border:1px solid var(--green);}
+  .tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:14px;}
+  .sb{background:#08080c;border-left:5px solid var(--yellow);padding:12px;}
+  .sl{font-size:.72rem;color:#aaa;}.sv{font-family:'Anton',sans-serif;font-size:1.3rem;margin-top:4px;}
+  .qd{background:#f4ecd8;color:#1a1a1a;padding:22px;font-family:'Courier Prime',monospace;border:2px dashed #555;position:relative;margin-bottom:18px;}
+  .sp{position:absolute;top:12px;right:14px;color:#b30000;border:2px solid #b30000;padding:2px 8px;font-weight:bold;transform:rotate(10deg);font-size:.8rem;}
+  .qm{background:#071324;color:#e0f2fe;padding:22px;border-left:6px solid var(--blue);border-top:2px solid var(--blue);}
+  .qm span{color:var(--blue);font-weight:800;font-size:.85rem;display:block;margin-top:10px;letter-spacing:1px;}
+  .pn{background:#fff799;color:#111;padding:18px 16px;font-family:'Courier Prime',monospace;font-weight:700;font-size:.95rem;line-height:1.5;box-shadow:6px 6px 0 rgba(0,0,0,.7);border-top:12px solid #e60012;}
+  .pn.b{background:#bae6fd;border-top-color:#0284c7;transform:rotate(1.5deg);}
+  .pn.p{background:#fecdd3;border-top-color:#e11d48;transform:rotate(-1.5deg);}
+  .pn.d{background:#18181b;color:var(--yellow);border:2px dashed var(--yellow);border-top:10px solid var(--yellow);transform:rotate(1deg);text-align:center;font-size:1.05rem;}
+  .pt{font-size:.7rem;text-transform:uppercase;letter-spacing:1px;opacity:.75;margin-bottom:6px;display:block;}
+</style>
+</head>
+<body>
+<div id="hs"><div class="tb" id="tb"><div class="th"><span>ROOT@SYS-OVERRIDE:~#</span><span>TARGET: ANGEL_DEVICE</span></div><div id="tl">&gt; INITIALIZING BREACH PROTOCOL...</div><div class="pw"><div class="pb" id="pb"></div></div></div></div>
+<div class="mw" id="ma"><div class="dg">
+  <div><div class="ri" id="sp"><div class="sc"><div class="st">THE CHANCES OF FINDING SOMEONE LIKE YOU AGAIN</div><div class="sr"><div class="rl" id="r1">7</div><div class="rl" id="r2">7</div><div class="rl" id="r3">7</div></div><div class="sm" id="sm">YOU ARE ONE-IN-A-KIND, TWIN!!!</div></div></div></div>
+  <div>
+    <div class="ri" id="s1"><div class="hb"><h1>HAPPY 17TH BDAY ANGEL!!</h1><p>LOVE YOU TWIN // P1 WORLD CHAMPION // RANK 17 UNLOCKED</p></div></div>
+    <div class="ri" id="s2"><div class="cb"><div class="cc"><h2>TO: ANGEL (TWIN)</h2><p>Happy 17th birthday twin!! You officially hit Level 17 and crossed the finish line in P1.</p><p>Through every late-night call, chaotic laugh, and unforgettable memory we've made along the way, life is way better with you around. Love you twin, have the best 17th ever!</p><div class="xb"><div class="xh">For thy birthday present: Send me code "Willington"</div></div></div></div></div>
+    <div class="ri" id="s3"><div class="cb"><h2 style="font-family:'Anton';color:var(--yellow);letter-spacing:1px;">PIT WALL TELEMETRY // LAP 17</h2><p style="color:#bbb;margin-top:4px;font-weight:800;">DU DU DU DU... MAX VERSTAPPEN</p><div class="tg"><div class="sb"><div class="sl">DRIVER</div><div class="sv">ANGEL (P1)</div></div><div class="sb"><div class="sl">ICON</div><div class="sv">MAX VERSTAPPEN #1</div></div><div class="sb"><div class="sl">SEASON</div><div class="sv">YEAR 17</div></div><div class="sb"><div class="sl">STATUS</div><div class="sv">UNDEFEATED</div></div></div></div></div>
+    <div class="ri" id="s4"><div class="qd"><div class="sp">BSD ARCHIVE</div><p style="font-style:italic;line-height:1.6;">"If you place yourself somewhere close to raw emotions where you're exposed to violence and death, instinct and desire, you can brush against man's true nature. I thought that way I could find a reason to live somehow."</p><p style="text-align:right;margin-top:10px;font-weight:bold;">— Osamu Dazai (Bungo Stray Dogs)</p></div><div class="qm"><p style="font-style:italic;line-height:1.6;">"For the past ten years, ever since that accident, I don't think I was really alive. But after coming to this city, and spending time with my friends... That's how, for the first time, I think I was able to start living."</p><span>— MAKOTO YUKI (PERSONA 3)</span></div></div>
+  </div>
+  <div>
+    <div class="ri" id="p1"><div class="pn"><span class="pt">PINNED NOTE // 01</span>"Yooo, Have the best 17th ever twin! ~Sylverost"</div></div>
+    <div class="ri" id="p2"><div class="pn b"><span class="pt">PINNED NOTE // 02</span>"May the Gods bow down before thee! for thee is the greatest of its kind: Mankind!"</div></div>
+    <div class="ri" id="p3"><div class="pn p"><span class="pt">PINNED NOTE // 03</span>"No matter what, keep living twin!"</div></div>
+    <div class="ri" id="p4"><div class="pn d"><span class="pt">LATER TONIGHT?</span>"Movie-night? Game-night? Or..."</div></div>
+  </div>
+</div></div>
+<script>
+window.onload = function() {
+  var tl = document.getElementById('tl');
+  var pb = document.getElementById('pb');
+  var tb = document.getElementById('tb');
+  var ls = [
+    "> BYPASSING DISCORD FIREWALL...",
+    "> INJECTING VERSTAPPEN_P1_TELEMETRY.DLL...",
+    "> STEALING HEART [PHANTOM THIEVES PROTOCOL]...",
+    "> DECRYPTING AGENCY & SEES ARCHIVES...",
+    "> ACCESS GRANTED. HAPPY 17TH BDAY ANGEL!!"
+  ];
+  var st = 0;
+  var tm = setInterval(function() {
+    if (st < ls.length) {
+      tl.innerText += "\n" + ls[st];
+      pb.style.width = ((st + 1) / ls.length) * 100 + "%";
+      st++;
+    } else {
+      clearInterval(tm);
+      tb.classList.add('gf');
+      setTimeout(function() {
+        document.getElementById('hs').style.display = 'none';
+        document.getElementById('ma').style.display = 'block';
+        ['s1','s2','p1','p2','p3','p4','s3','s4'].forEach(function(id, i) {
+          setTimeout(function() { document.getElementById(id).classList.add('show'); }, 200 + i * 300);
+        });
+        setTimeout(function() {
+          document.getElementById('sp').classList.add('show');
+          var n = ['1','2','3','4','5','6','7','8','9'], l1 = 0, l2 = 0, l3 = 0;
+          var sp = setInterval(function() {
+            if (!l1) document.getElementById('r1').innerText = n[Math.floor(Math.random() * 9)];
+            if (!l2) document.getElementById('r2').innerText = n[Math.floor(Math.random() * 9)];
+            if (!l3) document.getElementById('r3').innerText = n[Math.floor(Math.random() * 9)];
+          }, 60);
+          setTimeout(function() { l1 = 1; document.getElementById('r1').innerText = '0'; }, 1200);
+          setTimeout(function() { l2 = 1; document.getElementById('r2').innerText = '0'; }, 2000);
+          setTimeout(function() {
+            l3 = 1;
+            document.getElementById('r3').innerText = '0';
+            clearInterval(spin);
+            document.getElementById('sm').classList.add('show');
+          }, 2800);
+        }, 900);
+      }, 850);
+    }
+  }, 550);
+};
+</script>
+</body>
+</html>
